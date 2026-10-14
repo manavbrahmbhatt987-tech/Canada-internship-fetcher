@@ -52,6 +52,22 @@ class TestCanadaGate(unittest.TestCase):
     def test_empty_rejected(self):
         self.assertFalse(fp.is_canada_location(""))
 
+    def test_london_uk_rejected(self):
+        # regression: "London, United Kingdom" must not pass via London, Ontario
+        self.assertFalse(fp.is_canada_location("London, United Kingdom"))
+
+    def test_london_uk_abbr_rejected(self):
+        self.assertFalse(fp.is_canada_location("London, UK"))
+
+    def test_spelled_out_us_state_rejected(self):
+        self.assertFalse(fp.is_canada_location("Richmond, Virginia"))
+
+    def test_ontario_california_rejected(self):
+        self.assertFalse(fp.is_canada_location("Ontario, California"))
+
+    def test_london_ontario_still_accepted(self):
+        self.assertTrue(fp.is_canada_location("London, ON"))
+
 
 class TestTitleFilter(unittest.TestCase):
     def test_intern(self):
