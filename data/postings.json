@@ -10,7 +10,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -23,7 +23,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -36,7 +36,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -49,7 +49,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -62,7 +62,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -75,7 +75,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Astera Labs",
@@ -88,7 +88,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Cresta",
@@ -101,7 +101,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Cresta",
@@ -114,7 +114,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Cresta",
@@ -127,7 +127,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Cresta",
@@ -140,7 +140,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Cresta",
@@ -153,20 +153,46 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
-  "company": "Rocket Lab",
-  "title": "Business Development Intern Spring 2027",
-  "location": "Toronto, CAN",
-  "posting_url": "https://job-boards.greenhouse.io/rocketlab/jobs/7993736003",
-  "source": "Rocket Lab official careers (greenhouse)",
-  "sector": null,
-  "posted_date": null,
-  "description": null,
+  "company": "Kepler Communications",
+  "title": "FPGA Digital Design Engineering Intern (May 2027) (4 months)",
+  "location": "Toronto, Ontario",
+  "posting_url": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c",
+  "source": "Kepler Communications official careers (lever)",
+  "sector": "Hardware & Embedded",
+  "posted_date": "2026-10-02",
+  "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
   "deadline": null,
-  "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "company": "Kepler Communications",
+  "title": "Finance & Accounting Intern (May 2027) (8 - 16 months)",
+  "location": "Toronto, Ontario",
+  "posting_url": "https://jobs.lever.co/kepler/4c65f74a-cd70-426d-80f9-7e82b7fe05df",
+  "source": "Kepler Communications official careers (lever)",
+  "sector": "Business & Finance",
+  "posted_date": "2026-12-08",
+  "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
+  "deadline": null,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "company": "Kepler Communications",
+  "title": "Systems Engineering Intern (May 2027) (8-16 months)",
+  "location": "Toronto, Ontario",
+  "posting_url": "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa",
+  "source": "Kepler Communications official careers (lever)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-08",
+  "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
+  "deadline": null,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Rocket Lab",
@@ -179,7 +205,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Rocket Lab",
@@ -192,7 +218,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "company": "Rocket Lab",
@@ -205,6 +231,6 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  }
 ]
