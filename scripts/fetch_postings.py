@@ -55,6 +55,32 @@ US_STATES = ["al", "ak", "az", "ar", "ca", "co", "ct", "de", "fl", "ga",
              "sd", "tn", "tx", "ut", "vt", "va", "wa", "wv", "wi", "wy",
              "dc"]
 
+# Explicit non-Canada places. If a location names one of these, the gate
+# fails even when a Canadian city or province name appears too -
+# e.g. "London, United Kingdom" must not pass via London, Ontario, and
+# "Ontario, California" must not pass via the province name.
+NON_CA_PLACES = [
+    "u.s", "u.s.a", "us", "u.k", "uk", "united states", "united kingdom",
+    "england", "scotland", "wales", "northern ireland", "ireland",
+    "district of columbia",
+    "alabama", "alaska", "arizona", "arkansas", "california", "colorado",
+    "connecticut", "delaware", "florida", "georgia", "hawaii", "idaho",
+    "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana",
+    "maine", "maryland", "massachusetts", "michigan", "minnesota",
+    "mississippi", "missouri", "montana", "nebraska", "nevada",
+    "new hampshire", "new jersey", "new mexico", "new york",
+    "north carolina", "north dakota", "ohio", "oklahoma", "oregon",
+    "pennsylvania", "rhode island", "south carolina", "south dakota",
+    "tennessee", "texas", "utah", "vermont", "virginia", "washington",
+    "west virginia", "wisconsin", "wyoming",
+    "germany", "france", "spain", "italy", "portugal", "netherlands",
+    "belgium", "switzerland", "austria", "poland", "sweden", "norway",
+    "denmark", "finland", "australia", "new zealand", "japan", "china",
+    "india", "singapore", "brazil", "mexico",
+]
+NON_CA_RE = re.compile(r"\b(?:" + "|".join(
+    re.escape(p).replace(r"\ ", " ") for p in NON_CA_PLACES) + r")\b")
+
 
 def is_canada_location(loc: str) -> bool:
     """Hard Canada-only gate: remote counts only if open to Canada."""
@@ -70,6 +96,11 @@ def is_canada_location(loc: str) -> bool:
         return False  # bare "remote" with no country -> not verifiably Canada
     if "canada" in l:
         return True
+    # Explicit non-Canada country/state names fail the gate even when a
+    # Canadian city or province name appears too (e.g. "London, United
+    # Kingdom" must not pass via London, Ontario).
+    if NON_CA_RE.search(l):
+        return False
     if any(p in l for p in PROVINCES):
         return True
     if re.search(r"[,\(]\s*(" + "|".join(PROV_ABBR) + r")\b", l):
