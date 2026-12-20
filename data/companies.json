@@ -1,1 +1,56 @@
-[{"ats":"greenhouse","board":"cresta","company":"Cresta","note":"Verified live Oct 2026 via board's own posting URLs"},{"ats":"greenhouse","board":"rocketlab","company":"Rocket Lab","note":"Verified live Oct 2026 via board's own posting URLs"},{"ats":"greenhouse","board":"asteraearlycareer2027","company":"Astera Labs","note":"Early-career board; Toronto R&D + Burnaby offices confirmed"},{"ats":"lever","board":"kepler","company":"Kepler Communications","note":"Verified live Oct 2026 via board's own posting URLs"},{"ats":"ashby","board":"Superhuman Platform Inc","company":"Superhuman","note":"Verified live Oct 2026 via board's own posting URLs"},{"ats":"ashby","board":"exegy","company":"Exegy","note":"Verified live Oct 2026 via board's own posting URLs"}]
+[
+ {
+  "ats": "greenhouse",
+  "board": "cresta",
+  "company": "Cresta",
+  "note": "Verified live Oct 2026 via board's own posting URLs"
+ },
+ {
+  "ats": "greenhouse",
+  "board": "rocketlab",
+  "company": "Rocket Lab",
+  "note": "Verified live Oct 2026 via board's own posting URLs"
+ },
+ {
+  "ats": "greenhouse",
+  "board": "asteraearlycareer2027",
+  "company": "Astera Labs",
+  "note": "Early-career board; Toronto R&D + Burnaby offices confirmed"
+ },
+ {
+  "ats": "lever",
+  "board": "kepler",
+  "company": "Kepler Communications",
+  "note": "Verified live Oct 2026 via board's own posting URLs"
+ },
+ {
+  "ats": "ashby",
+  "board": "Superhuman Platform Inc",
+  "company": "Superhuman",
+  "note": "Verified live Oct 2026 via board's own posting URLs"
+ },
+ {
+  "ats": "ashby",
+  "board": "exegy",
+  "company": "Exegy",
+  "note": "Verified live Oct 2026 via board's own posting URLs"
+ },
+ {
+  "ats": "greenhouse",
+  "board": "stripe",
+  "company": "Stripe",
+  "note": "Verified live 2026-12-20, Toronto intern roles"
+ },
+ {
+  "ats": "ashby",
+  "board": "wealthsimple",
+  "company": "Wealthsimple",
+  "note": "Verified live 2026-12-20"
+ },
+ {
+  "ats": "ashby",
+  "board": "cohere",
+  "company": "Cohere",
+  "note": "Verified live 2026-12-20"
+ }
+]

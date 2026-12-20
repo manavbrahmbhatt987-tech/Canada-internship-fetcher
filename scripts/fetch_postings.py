@@ -369,6 +369,19 @@ def main():
     fresh = [r for r in kept.values()
              if (now_utc.date() -
                  datetime.fromisoformat(r["last_seen"]).date()).days <= 14]
+    # Dedupe on (company, normalized title, city): same role via ATS and
+    # aggregator/community list should appear once. Official ATS wins.
+    def identity(r):
+        norm = lambda v: re.sub(r"[^a-z0-9]+", " ", (v or "").lower()).strip()
+        city = (r["location"] or "").split(",")[0]
+        return (norm(r["company"]), norm(r["title"]), norm(city))
+    by_identity = {}
+    for r in fresh:
+        key = identity(r)
+        prior = by_identity.get(key)
+        if prior is None or "official careers" in r["source"]:
+            by_identity[key] = r
+    fresh = list(by_identity.values())
     fresh.sort(key=lambda r: (r["company"], r["title"]))
 
     json.dump(fresh, open(POSTINGS, "w"), indent=1, ensure_ascii=False)
