@@ -235,6 +235,56 @@ def fetch_ashby(board: str):
 FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever,
             "ashby": fetch_ashby}
 
+# Community-maintained Canadian internship list (SimplifyJobs-derived,
+# refreshed every 30 minutes upstream). Structured JSON, no key needed.
+# We still re-apply our own Canada-only gate and title filter to every row.
+FROGG_URL = ("https://raw.githubusercontent.com/seun-ipaye/"
+             "frogg-canadian-internships/main/listings.json")
+PAST_TERMS = {"fall 2026", "summer 2026", "winter 2026", "spring 2026"}
+
+
+def clean_url(url: str) -> str:
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    parts = urlsplit(url or "")
+    query = [(k, v) for k, v in parse_qsl(parts.query)
+             if not k.startswith("utm_") and k not in ("ref", "source")]
+    return urlunsplit((parts.scheme, parts.netloc, parts.path,
+                       urlencode(query), ""))
+
+
+def canada_segment(location: str):
+    """Return the Canada part of a multi-location string, else None."""
+    for seg in re.split(r";", location or ""):
+        seg = seg.strip()
+        if seg and is_canada_location(seg):
+            return seg
+    return None
+
+
+def fetch_frogg():
+    d = get_json(FROGG_URL)
+    if not d:
+        return []
+    out = []
+    for j in d:
+        if (j.get("status") or "open").lower() != "open":
+            continue
+        if (j.get("term") or "").strip().lower() in PAST_TERMS:
+            continue
+        loc = canada_segment(j.get("location", ""))
+        if not loc:
+            continue
+        out.append({
+            "company": (j.get("company") or "").strip(),
+            "title": (j.get("role") or "").strip(),
+            "location": loc,
+            "url": clean_url(j.get("link", "")),
+            "posted_date": j.get("date_posted"),
+            "description": None,
+            "source": "Frogg Canadian internships list (community)",
+        })
+    return out
+
 # ------------------------------------------------------------------- main
 
 def main():
@@ -282,6 +332,35 @@ def main():
                 }
                 new += 1
             kept[url] = row
+
+    print("[Frogg] community Canadian internships list")
+    frogg_jobs = fetch_frogg()
+    scanned += len(frogg_jobs)
+    for j in frogg_jobs:
+        if not j["company"] or not TITLE_RE.search(j["title"]):
+            continue
+        if not j["url"] or j["url"] in kept:
+            continue
+        url = j["url"]
+        if url in prev:
+            row = prev[url]
+            row["last_seen"] = today
+        else:
+            row = {
+                "company": j["company"][:160],
+                "title": j["title"][:240],
+                "location": j["location"][:320],
+                "posting_url": url,
+                "source": j["source"],
+                "sector": guess_sector(j["title"]),
+                "posted_date": j["posted_date"],
+                "description": None,
+                "deadline": None,
+                "first_seen": today,
+                "last_seen": today,
+            }
+            new += 1
+        kept[url] = row
 
     # drop listings unseen for 14+ days (dead-link pruning lite)
     fresh = [r for r in kept.values()

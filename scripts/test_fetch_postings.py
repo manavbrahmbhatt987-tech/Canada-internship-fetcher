@@ -128,3 +128,18 @@ class TestGreenhouseParsing(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestFroggSource(unittest.TestCase):
+    def test_clean_url_strips_tracking(self):
+        self.assertEqual(
+            fp.clean_url("https://jobs.lever.co/mirego/abc/apply?utm_source=Simplify&ref=Simplify"),
+            "https://jobs.lever.co/mirego/abc/apply",
+        )
+
+    def test_canada_segment_picks_canada_part(self):
+        self.assertEqual(
+            fp.canada_segment("New York, NY, USA; Toronto, ON, Canada"),
+            "Toronto, ON, Canada",
+        )
+        self.assertIsNone(fp.canada_segment("New York, NY, USA"))
