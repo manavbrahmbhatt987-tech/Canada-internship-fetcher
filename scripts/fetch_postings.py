@@ -24,7 +24,7 @@ UA = {"User-Agent": "canada-internship-fetcher/1.0 (+github-actions)"}
 
 # ---------------------------------------------------------------- filters
 
-TITLE_RE = re.compile(r"\bintern(ship)?s?\b|\bco-?ops?\b|\bstudents?\b", re.I)
+TITLE_RE = re.compile(r"\bintern(ship)?s?\b|\bco-?ops?\b|\bstudents?\b|\bplacements?\b", re.I)
 
 PROVINCES = [
     "ontario", "quebec", "british columbia", "alberta", "manitoba",
@@ -115,6 +115,9 @@ def is_canada_location(loc: str) -> bool:
 
 
 SECTOR_KEYWORDS = [
+    ("PSW & Care Support", ["personal support worker", "psw", "caregiver",
+                            "home care", "long-term care", "support worker",
+                            "care aide", "health care aide"]),
     ("Cybersecurity", ["cyber", "security analyst", "infosec", "penetration"]),
     ("Hardware & Embedded", ["hardware", "firmware", "embedded", "fpga",
                              "rtl", "asic", "semiconductor", "pcb",
