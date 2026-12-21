@@ -235,8 +235,51 @@ def fetch_ashby(board: str):
     return out
 
 
+def fetch_workday(board: str):
+    """board = host/tenant/site, e.g. tmx.wd3.myworkdayjobs.com/tmx/TMX_Careers.
+    Uses the public Workday CXS jobs search. Search terms are broad; the
+    title + Canada gates in main() do the real filtering."""
+    host, tenant, site = board.split("/", 2)
+    url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    out, seen = [], set()
+    for term in ("intern", "student", "co-op"):
+        offset = 0
+        while offset < 100:
+            body = json.dumps({"appliedFacets": {}, "limit": 20,
+                               "offset": offset, "searchText": term}).encode()
+            req = urllib.request.Request(
+                url, data=body,
+                headers={**UA, "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    d = json.load(r)
+            except Exception as e:
+                print(f"  !! workday {board} {term}: {e}")
+                break
+            jobs = d.get("jobPostings", [])
+            if not jobs:
+                break
+            for j in jobs:
+                path = j.get("externalPath", "")
+                if not path or path in seen:
+                    continue
+                seen.add(path)
+                out.append({
+                    "title": j.get("title", ""),
+                    "location": j.get("locationsText", "") or "",
+                    "url": f"https://{host}/en-US/{site}{path}",
+                    "posted_date": None,
+                    "description": None,
+                })
+            offset += len(jobs)
+            if offset >= (d.get("total") or 0):
+                break
+            time.sleep(0.5)
+    return out
+
+
 FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever,
-            "ashby": fetch_ashby}
+            "ashby": fetch_ashby, "workday": fetch_workday}
 
 # Community-maintained Canadian internship list (SimplifyJobs-derived,
 # refreshed every 30 minutes upstream). Structured JSON, no key needed.

@@ -169,6 +169,19 @@
   "last_seen": "2026-12-21"
  },
  {
+  "company": "Analog Devices",
+  "title": "Product Engineering (Prod Dev) Intern",
+  "location": "Canada, Ottawa",
+  "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447",
+  "source": "Analog Devices official careers (workday)",
+  "sector": "Product & Design",
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
   "company": "Analysis Group",
   "title": "Data Science Intern",
   "location": "Montreal, QC, Canada",
@@ -189,19 +202,6 @@
   "source": "Frogg Canadian internships list (community)",
   "sector": "Data & AI",
   "posted_date": "2026-12-03",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21"
- },
- {
-  "company": "Angel Host",
-  "title": "AI Product Engineer Intern Co-op",
-  "location": "Montreal, QC, Canada",
-  "posting_url": "https://angelhost.bamboohr.com/careers/123/",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Product & Design",
-  "posted_date": "2026-11-17",
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
@@ -741,19 +741,6 @@
   "last_seen": "2026-12-21"
  },
  {
-  "company": "Canada Rocket Company",
-  "title": "Avionics Intern - Avionics",
-  "location": "Toronto, ON, Canada",
-  "posting_url": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": null,
-  "posted_date": "2026-12-17",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21"
- },
- {
   "company": "Canadian Solar",
   "title": "Data Engineer Intern",
   "location": "Kitchener, ON, Canada",
@@ -1242,32 +1229,6 @@
   "source": "Frogg Canadian internships list (community)",
   "sector": "Data & AI",
   "posted_date": "2026-08-07",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21"
- },
- {
-  "company": "Equitable Bank",
-  "title": "Software Engineer Intern",
-  "location": "Toronto, ON, Canada",
-  "posting_url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Software & IT",
-  "posted_date": "2026-10-08",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21"
- },
- {
-  "company": "FanDuel",
-  "title": "Research & Insights Co-op",
-  "location": "Toronto, ON, Canada",
-  "posting_url": "https://boards.greenhouse.io/embed/job_app?token=8496320",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": null,
-  "posted_date": "2026-12-16",
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
@@ -1951,19 +1912,6 @@
  },
  {
   "company": "Huawei",
-  "title": "Researcher Intern - Multimodal AI & Interaction",
-  "location": "Markham, ON, Canada",
-  "posting_url": "https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": null,
-  "posted_date": "2026-09-04",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21"
- },
- {
-  "company": "Huawei",
   "title": "Researcher Intern - Physical AI",
   "location": "Montreal, QC, Canada",
   "posting_url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
@@ -2054,6 +2002,19 @@
   "last_seen": "2026-12-21"
  },
  {
+  "company": "Jonas Software",
+  "title": "AI Software Engineer Intern",
+  "location": "Markham, ON, Canada",
+  "posting_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-21",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
   "company": "KPMG",
   "title": "AI Builder Intern/Co-op",
   "location": "Montreal, QC, Canada",
@@ -2090,6 +2051,19 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Keyera",
+  "title": "Leak Detection Co-op",
+  "location": "Calgary, AB, Canada",
+  "posting_url": "https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-21",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-21"
  },
  {
@@ -2315,6 +2289,19 @@
  },
  {
   "company": "Marvell",
+  "title": "Analog Layout Intern - BS - Co-Op 2027",
+  "location": "Vancouver, Canada",
+  "posting_url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773",
+  "source": "Marvell official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Marvell",
   "title": "Analog Layout Intern Co-op",
   "location": "Vancouver, BC, Canada",
   "posting_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773",
@@ -2328,6 +2315,19 @@
  },
  {
   "company": "Marvell",
+  "title": "DSP & Systems Architecture Intern",
+  "location": "Toronto, Canada",
+  "posting_url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806",
+  "source": "Marvell official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Marvell",
   "title": "Design Verification Intern",
   "location": "Ottawa, ON, Canada",
   "posting_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108",
@@ -2337,6 +2337,32 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Marvell",
+  "title": "Design Verification Intern - BS/MS - 2027",
+  "location": "Ottawa, Canada",
+  "posting_url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108",
+  "source": "Marvell official careers (workday)",
+  "sector": "Product & Design",
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Marvell",
+  "title": "Digital IC Design Intern - (BS/MS) Co-Op 2027",
+  "location": "Ottawa, Canada",
+  "posting_url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648",
+  "source": "Marvell official careers (workday)",
+  "sector": "Product & Design",
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-21"
  },
  {
@@ -3901,6 +3927,32 @@
  },
  {
   "company": "Royal Bank of Canada",
+  "title": "Credit Modeling & Methodology Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-21",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Credit Modeling Intern - Credit Modeling & Methodology",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-21",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "Royal Bank of Canada",
   "title": "Data Analyst Co-op Intern",
   "location": "Toronto, ON, Canada",
   "posting_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1",
@@ -4111,7 +4163,7 @@
   "company": "Royal Bank of Canada",
   "title": "Quantitative Risk Intern - Group Risk Management",
   "location": "Toronto, ON, Canada",
-  "posting_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404",
+  "posting_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1",
   "source": "Frogg Canadian internships list (community)",
   "sector": null,
   "posted_date": "2026-12-21",
@@ -4332,13 +4384,13 @@
   "company": "Ryan",
   "title": "Software Engineer Intern",
   "location": "North York, ON, Canada",
-  "posting_url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
+  "posting_url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
   "source": "Frogg Canadian internships list (community)",
   "sector": "Software & IT",
   "posted_date": "2026-10-29",
   "description": null,
   "deadline": null,
-  "first_seen": "2026-12-20",
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-21"
  },
  {
@@ -4677,6 +4729,45 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "TMX Group",
+  "title": "Audio Visual Support Intern",
+  "location": "Toronto - 100 Adelaide St W",
+  "posting_url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Audio-Visual-Support-Intern_R-6653",
+  "source": "TMX Group official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "TMX Group",
+  "title": "Cash Management Officer - Tax Intern",
+  "location": "Toronto - 100 Adelaide St W",
+  "posting_url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Cash-Management-Officer---Tax_R-6588",
+  "source": "TMX Group official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "company": "TMX Group",
+  "title": "Sustainability & ESG Coordinator Intern",
+  "location": "Calgary - 685 Centre Street SW",
+  "posting_url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Calgary---685-Centre-Street-SW/Sustainability---ESG-Coordinator-Intern_R-6776",
+  "source": "TMX Group official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-21"
  },
  {

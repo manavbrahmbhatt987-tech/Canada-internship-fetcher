@@ -52,5 +52,35 @@
   "board": "cohere",
   "company": "Cohere",
   "note": "Verified live 2026-12-20"
+ },
+ {
+  "ats": "workday",
+  "board": "tmx.wd3.myworkdayjobs.com/tmx/TMX_Careers",
+  "company": "TMX Group",
+  "note": "Added 2026-12-21 after MANAV found 3 TMX interns missing from board"
+ },
+ {
+  "ats": "workday",
+  "board": "marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers2",
+  "company": "Marvell",
+  "note": "Workday CXS verified 2026-12-21"
+ },
+ {
+  "ats": "workday",
+  "board": "nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
+  "company": "NVIDIA Corporation",
+  "note": "Workday CXS verified 2026-12-21"
+ },
+ {
+  "ats": "workday",
+  "board": "analogdevices.wd1.myworkdayjobs.com/analogdevices/External",
+  "company": "Analog Devices",
+  "note": "Workday CXS verified 2026-12-21"
+ },
+ {
+  "ats": "workday",
+  "board": "homedepot.wd5.myworkdayjobs.com/homedepot/CareerDepotCanada",
+  "company": "The Home Depot, Inc.",
+  "note": "Canada Workday site, verified 2026-12-21"
  }
 ]
