@@ -160,5 +160,53 @@
   "board": "faire",
   "company": "Faire",
   "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "suncor.wd1.myworkdayjobs.com/suncor/Suncor_External",
+  "company": "Suncor Energy",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "cenovus.wd3.myworkdayjobs.com/cenovus/careers",
+  "company": "Cenovus Energy",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "enbridge.wd3.myworkdayjobs.com/enbridge/enbridge_careers",
+  "company": "Enbridge",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "canadiantirecorporation.wd3.myworkdayjobs.com/canadiantirecorporation/enterprise_external_careers_site",
+  "company": "Canadian Tire",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "sunlife.wd3.myworkdayjobs.com/sunlife/Experienced-Jobs",
+  "company": "Sun Life",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "intactfc.wd3.myworkdayjobs.com/intactfc/intactfc",
+  "company": "Intact Financial",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "rbi.wd3.myworkdayjobs.com/rbi/RBI_External_Career_Site",
+  "company": "Restaurant Brands International",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "brookfield.wd5.myworkdayjobs.com/brookfield/brookfield",
+  "company": "Brookfield",
+  "note": "TSX60 hqmap expansion verified live 2026-12-23"
  }
 ]
