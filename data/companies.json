@@ -82,5 +82,83 @@
   "board": "homedepot.wd5.myworkdayjobs.com/homedepot/CareerDepotCanada",
   "company": "The Home Depot, Inc.",
   "note": "Canada Workday site, verified 2026-12-21"
+ },
+ {
+  "ats": "workday",
+  "board": "rbc.wd3.myworkdayjobs.com/rbc/RBCEARLYTALENT1",
+  "company": "RBC",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "td.wd3.myworkdayjobs.com/td/TD_Bank_Careers",
+  "company": "TD Bank",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "bmo.wd3.myworkdayjobs.com/bmo/External",
+  "company": "BMO",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "cibc.wd3.myworkdayjobs.com/cibc/search",
+  "company": "CIBC",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "manulife.wd3.myworkdayjobs.com/manulife/MFCJH_Jobs",
+  "company": "Manulife",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "thomsonreuters.wd5.myworkdayjobs.com/thomsonreuters/External_Career_Site",
+  "company": "Thomson Reuters",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "altera.wd1.myworkdayjobs.com/altera/altera",
+  "company": "Altera",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "intel.wd1.myworkdayjobs.com/intel/External",
+  "company": "Intel",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "cisco.wd5.myworkdayjobs.com/cisco/Cisco_Careers",
+  "company": "Cisco",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "cineplex.wd3.myworkdayjobs.com/cineplex/Cineplex",
+  "company": "Cineplex",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "workday",
+  "board": "mlse.wd3.myworkdayjobs.com/mlse/MLSE",
+  "company": "MLSE",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "ashby",
+  "board": "1password",
+  "company": "1Password",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
+ },
+ {
+  "ats": "greenhouse",
+  "board": "faire",
+  "company": "Faire",
+  "note": "Verified live 2026-12-23, big-company expansion (banks/telcos/large Canadian employers requested); Scotiabank/National/Bell/Rogers/Telus not on public Workday/Greenhouse/Lever/Ashby found that day"
  }
 ]
