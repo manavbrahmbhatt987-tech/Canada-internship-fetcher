@@ -208,5 +208,17 @@
   "board": "brookfield.wd5.myworkdayjobs.com/brookfield/brookfield",
   "company": "Brookfield",
   "note": "TSX60 hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "cae.wd3.myworkdayjobs.com/cae/career",
+  "company": "CAE",
+  "note": "TSX60, board path supplied by MANAV, verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "magna.wd3.myworkdayjobs.com/magna/Magna",
+  "company": "Magna International",
+  "note": "TSX60, board path supplied by MANAV, verified live 2026-12-23"
  }
 ]
