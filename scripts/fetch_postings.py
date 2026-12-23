@@ -246,10 +246,34 @@ def fetch_workday(board: str):
     host, tenant, site = board.split("/", 2)
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     out, seen = [], set()
+    # Canada facet: big global boards (Magna intern = 1115 worldwide) would
+    # blow the 100-per-term cap before reaching Canada rows. Discover the
+    # tenant's Canada country-facet id from a probe call and apply it to
+    # every search, so the API itself returns Canada-only results.
+    canada_facets = {}
+    try:
+        probe = urllib.request.Request(
+            url, data=json.dumps({"appliedFacets": {}, "limit": 1,
+                                  "offset": 0, "searchText": "intern"}).encode(),
+            headers={**UA, "Content-Type": "application/json"})
+        with urllib.request.urlopen(probe, timeout=30) as r:
+            facets = json.load(r).get("facets", [])
+        for f in facets:
+            param = f.get("facetParameter") or ""
+            if "countr" not in param.lower():
+                continue
+            for v in f.get("values", []):
+                if isinstance(v, dict) and v.get("descriptor") == "Canada":
+                    canada_facets = {param: [v["id"]]}
+        if canada_facets:
+            print(f"  .. workday {board}: Canada facet {list(canada_facets)[0]}")
+    except Exception as e:
+        print(f"  .. workday {board}: Canada facet probe failed ({e}), unfiltered")
+    time.sleep(2)
     for term in ("intern", "student", "co-op"):
         offset = 0
         while offset < 100:
-            body = json.dumps({"appliedFacets": {}, "limit": 20,
+            body = json.dumps({"appliedFacets": canada_facets, "limit": 20,
                                "offset": offset, "searchText": term}).encode()
             req = urllib.request.Request(
                 url, data=body,
