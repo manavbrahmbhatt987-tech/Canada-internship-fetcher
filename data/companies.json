@@ -220,5 +220,17 @@
   "board": "magna.wd3.myworkdayjobs.com/magna/Magna",
   "company": "Magna International",
   "note": "TSX60, board path supplied by MANAV, verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "finning.wd3.myworkdayjobs.com/finning/External",
+  "company": "Finning International",
+  "note": "TSX Composite hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "ia.wd3.myworkdayjobs.com/ia/Professional",
+  "company": "iA Financial Group",
+  "note": "TSX Composite hqmap expansion verified live 2026-12-23"
  }
 ]
