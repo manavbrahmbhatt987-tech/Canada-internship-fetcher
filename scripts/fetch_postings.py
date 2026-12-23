@@ -12,6 +12,7 @@ Stdlib only - no pip install needed.
 import json
 import re
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -235,6 +236,9 @@ def fetch_ashby(board: str):
     return out
 
 
+WORKDAY_FAILED_BOARDS = set()
+
+
 def fetch_workday(board: str):
     """board = host/tenant/site, e.g. tmx.wd3.myworkdayjobs.com/tmx/TMX_Careers.
     Uses the public Workday CXS jobs search. Search terms are broad; the
@@ -250,11 +254,27 @@ def fetch_workday(board: str):
             req = urllib.request.Request(
                 url, data=body,
                 headers={**UA, "Content-Type": "application/json"})
-            try:
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    d = json.load(r)
-            except Exception as e:
-                print(f"  !! workday {board} {term}: {e}")
+            d = None
+            for attempt, wait in enumerate((0, 5, 15, 30)):
+                if wait:
+                    time.sleep(wait)
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        d = json.load(r)
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code == 429 and attempt < 3:
+                        print(f"  .. workday {board} {term}: 429, "
+                              f"retry {attempt + 1} after backoff")
+                        continue
+                    print(f"  !! workday {board} {term}: {e}")
+                    WORKDAY_FAILED_BOARDS.add(board)
+                    break
+                except Exception as e:
+                    print(f"  !! workday {board} {term}: {e}")
+                    WORKDAY_FAILED_BOARDS.add(board)
+                    break
+            if d is None:
                 break
             jobs = d.get("jobPostings", [])
             if not jobs:
@@ -274,7 +294,8 @@ def fetch_workday(board: str):
             offset += len(jobs)
             if offset >= (d.get("total") or 0):
                 break
-            time.sleep(0.5)
+            time.sleep(2)  # Workday rate-limits bursts (429 on 2026-12-23 run)
+        time.sleep(2)
     return out
 
 
@@ -378,6 +399,20 @@ def main():
                 }
                 new += 1
             kept[url] = row
+
+    # If a Workday board rate-limited us (429), carry its previous rows
+    # forward instead of dropping live postings (TMX vanished this way on
+    # 2026-12-23). Rows still expire via the 14-day unseen rule below
+    # because last_seen is not refreshed.
+    failed_companies = {c["company"] for c in companies
+                        if c["ats"] == "workday"
+                        and c["board"] in WORKDAY_FAILED_BOARDS}
+    for url, row in prev.items():
+        if row.get("company") in failed_companies and url not in kept:
+            kept[url] = row
+    if failed_companies:
+        print(f"  carried forward previous rows for: "
+              f"{', '.join(sorted(failed_companies))}")
 
     print("[Frogg] community Canadian internships list")
     frogg_jobs = fetch_frogg()
