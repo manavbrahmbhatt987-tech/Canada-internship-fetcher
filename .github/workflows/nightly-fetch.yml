@@ -41,4 +41,5 @@ jobs:
           git config user.email "internship-fetcher@users.noreply.github.com"
           git add data/postings.json data/meta.json
           git diff --cached --quiet || git commit -m "nightly fetch $(date -u +%F)"
+          git pull --rebase origin main || true
           git push
