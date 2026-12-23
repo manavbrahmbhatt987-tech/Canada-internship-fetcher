@@ -27,6 +27,14 @@ jobs:
       - name: Fetch Canada internship postings
         run: python3 scripts/fetch_postings.py
 
+      - name: Upload postings to board (Cloudflare KV via API)
+        env:
+          FETCHER_UPLOAD_TOKEN: ${{ secrets.FETCHER_UPLOAD_TOKEN }}
+        run: |
+          if [ -z "$FETCHER_UPLOAD_TOKEN" ]; then echo "upload token not set, skipping"; exit 0; fi
+          python3 -c "import json; json.dump({'postings':json.load(open('data/postings.json')),'meta':json.load(open('data/meta.json'))}, open('/tmp/upload.json','w'))"
+          curl -sf -X PUT https://canadainternshipboard.com/api/postings -H "Authorization: Bearer $FETCHER_UPLOAD_TOKEN" -H "Content-Type: application/json" --data-binary @/tmp/upload.json
+
       - name: Commit updated data
         run: |
           git config user.name "internship-fetcher"
