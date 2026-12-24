@@ -484,6 +484,14 @@ def main():
         if prior is None or "official careers" in r["source"]:
             by_identity[key] = r
     fresh = list(by_identity.values())
+    # User-confirmed stale postings never come back, even if a source
+    # (e.g. the community list) still carries them.
+    try:
+        blocked = {b["posting_url"] for b in
+                   json.load(open("data/blocklist.json"))}
+    except Exception:
+        blocked = set()
+    fresh = [r for r in fresh if r["posting_url"] not in blocked]
     fresh.sort(key=lambda r: (r["company"], r["title"]))
 
     json.dump(fresh, open(POSTINGS, "w"), indent=1, ensure_ascii=False)
