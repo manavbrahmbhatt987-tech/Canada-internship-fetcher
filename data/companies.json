@@ -232,5 +232,11 @@
   "board": "ia.wd3.myworkdayjobs.com/ia/Professional",
   "company": "iA Financial Group",
   "note": "TSX Composite hqmap expansion verified live 2026-12-23"
+ },
+ {
+  "ats": "workday",
+  "board": "bmo.wd3.myworkdayjobs.com/bmo/Privileged",
+  "company": "BMO",
+  "note": "student board, Junior Software Developer verified live 2026-12-23"
  }
 ]
