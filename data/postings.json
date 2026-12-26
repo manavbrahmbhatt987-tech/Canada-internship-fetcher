@@ -10,7 +10,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "AON3D",
@@ -23,7 +23,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Acceldata",
@@ -36,7 +36,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Acuity",
@@ -49,7 +49,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Aecon Group",
+  "title": "GIS Analyst Co-op",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Alayacare",
@@ -62,7 +75,33 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Alstom",
+  "title": "Data Science & AI Intern - Quality",
+  "location": "St-Bruno-de-Montarville, QC, Canada",
+  "posting_url": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Alstom",
+  "title": "Methods and Tools Intern 1",
+  "location": "St-Bruno-de-Montarville, QC, Canada",
+  "posting_url": "https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Altera",
@@ -75,7 +114,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Amazon",
@@ -88,7 +127,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Amazon",
@@ -101,7 +140,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Amazon",
@@ -114,7 +153,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Amazon",
@@ -127,7 +166,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Amazon",
@@ -140,7 +179,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Analog Devices",
@@ -218,7 +257,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Analysis Group",
@@ -231,7 +270,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Aptiv",
@@ -244,7 +283,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Aptiv",
@@ -257,7 +296,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Aptiv",
@@ -270,7 +309,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Aptiv",
@@ -283,7 +322,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Aptiv",
@@ -296,7 +335,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Asana",
@@ -309,7 +348,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -322,7 +361,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -335,7 +374,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -348,7 +387,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -361,7 +400,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -374,7 +413,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -387,7 +426,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -400,7 +439,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -413,7 +452,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Astera Labs",
@@ -426,7 +465,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "AtkinsRéalis",
@@ -439,7 +478,59 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Autodesk",
+  "title": "Cloud Developer Intern - Time Tracking",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Autodesk",
+  "title": "Product Management Intern - Manufacturing",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://autodesk.eightfold.ai/careers/job/1443154162149",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Product & Design",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Autodesk",
+  "title": "Software Developer Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Autodesk",
+  "title": "Software Developer Intern - Time Tracking",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BDO Canada",
@@ -452,7 +543,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -465,7 +556,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -478,7 +569,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -556,7 +647,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -677,6 +768,19 @@
  },
  {
   "company": "BMO",
+  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
+  "location": "Halifax, NS, CAN",
+  "posting_url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Halifax-NS-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260034137-2",
+  "source": "BMO official careers (workday)",
+  "sector": "Business & Finance",
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "BMO",
   "title": "Private Wealth Administrative Assistant - Calgary, Summer 2027 (Co-op/Internship) - 4 months",
   "location": "Calgary, AB, CAN",
   "posting_url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Calgary-AB-CAN/Private-Wealth-Administrative-Assistant---Calgary--Summer-2027--Co-op-Internship----4-months_R260032710-1",
@@ -790,7 +894,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -803,7 +907,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -816,7 +920,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "BMO",
+  "title": "Représentant(e) service à la clientèle (Co-op/Internship), Été 2027 - 4 mois",
+  "location": "Repentigny, QC, CAN",
+  "posting_url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Repentigny-QC-CAN/Reprsentant-e--service--la-clientle--Co-op-Internship---t-2027---4-mois_R260034414",
+  "source": "BMO official careers (workday)",
+  "sector": null,
+  "posted_date": null,
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BMO",
@@ -907,7 +1024,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -920,7 +1037,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -933,7 +1050,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -946,7 +1063,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -959,7 +1076,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -972,7 +1089,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -985,7 +1102,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -998,7 +1115,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -1011,7 +1128,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -1024,7 +1141,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -1037,7 +1154,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Bank of Montreal",
@@ -1050,7 +1167,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "BiblioCommons",
@@ -1063,7 +1180,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Birdseye Security Solutions",
@@ -1076,7 +1193,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Blue Robotics",
@@ -1089,7 +1206,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Boson Ai",
@@ -1102,7 +1219,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Brave",
@@ -1115,7 +1232,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Brookfield",
@@ -1141,7 +1258,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "CAE",
@@ -1167,7 +1284,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "CCLIM - Quantitative Equity",
@@ -1180,7 +1297,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "CDPQ",
+  "title": "Quantitative Finance Intern",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Business & Finance",
+  "posted_date": "2026-12-15",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Cadence Design Systems",
@@ -1193,7 +1323,163 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Advanced Technology Engineering Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Energy Management Intern - Network Operations",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Engineering Advanced Technology Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Engineering Advanced Technology Intern - Advanced Technology Engineering",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Engineering Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Environmental Data Analytics and Dashboards Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Market Analyst Automotive Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Onboard and Network Developer Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Railcar Productivity Intern - Network Operations",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Product & Design",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Software Engineer Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Software Engineering Developer Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Canadian National Railway",
+  "title": "Software Engineering Intern",
+  "location": "Canada",
+  "posting_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Canadian Strategic Missions",
@@ -1206,7 +1492,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1219,7 +1505,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1232,7 +1518,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1245,7 +1531,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1258,7 +1544,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1271,7 +1557,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1284,7 +1570,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1297,7 +1583,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital One",
@@ -1310,7 +1596,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital de Recherche Tower",
@@ -1323,7 +1609,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Capital de Recherche Tower",
@@ -1336,7 +1622,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Cboe",
@@ -1349,7 +1635,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Celestica",
@@ -1362,7 +1648,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Celestica",
@@ -1375,7 +1661,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Celestica",
@@ -1388,7 +1674,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Celestica",
@@ -1401,7 +1687,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Cenovus Energy",
@@ -1427,7 +1713,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "City of Woodstock",
@@ -1440,7 +1726,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Clarius Mobile Health",
@@ -1453,7 +1739,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Co-operators",
@@ -1466,7 +1752,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Connor, Clark & Lunn Financial Group",
@@ -1479,7 +1765,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Corpay",
@@ -1492,7 +1778,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Cresta",
@@ -1505,7 +1791,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "DFX5",
@@ -1518,7 +1804,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "DFX5",
@@ -1531,7 +1817,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Danaher",
@@ -1544,7 +1830,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "DataVisor",
@@ -1557,7 +1843,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Databricks",
@@ -1570,7 +1856,124 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Analyst Intern - Analytic Insights",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Analyst Intern - Financial Engineering & Modeling",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Praticien en ingénierie Intern - Eai&D, Ingénierie",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Software Engineer Intern - Innovation CoE",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Tech & Transformation Co-op/Intern - Engineering",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Deloitte",
+  "title": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "District Municipality of Muskoka",
+  "title": "Summer Student - 911 Verification Intern - Verification",
+  "location": "Bracebridge, ON, Canada",
+  "posting_url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "DoorDash",
@@ -1583,7 +1986,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Eaton",
@@ -1596,72 +1999,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Eclipse Automation",
-  "title": "Automation Service Solutions Co-op",
-  "location": "Cambridge, ON, Canada",
-  "posting_url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": null,
-  "posted_date": "2026-10-20",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Eclipse Automation",
-  "title": "Electrical Engineering Hardware Design Co-op",
-  "location": "Cambridge, ON, Canada",
-  "posting_url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Hardware & Embedded",
-  "posted_date": "2026-10-20",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Eclipse Automation",
-  "title": "Hardware Design Co-op",
-  "location": "Cambridge, ON, Canada",
-  "posting_url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Hardware & Embedded",
-  "posted_date": "2026-10-19",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Eclipse Automation",
-  "title": "Software Design Co-op - Nuclear",
-  "location": "Cambridge, ON, Canada",
-  "posting_url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Software & IT",
-  "posted_date": "2026-10-20",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Eclipse Automation",
-  "title": "Software Developer Co-op",
-  "location": "Cambridge, ON, Canada",
-  "posting_url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": "Software & IT",
-  "posted_date": "2026-10-20",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Elk Valley Resources",
@@ -1674,7 +2012,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Elk Valley Resources",
@@ -1687,7 +2025,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Encepta",
@@ -1700,7 +2038,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Encepta",
@@ -1713,7 +2051,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Epic Games",
@@ -1726,7 +2064,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Epic Games",
@@ -1739,7 +2077,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "GIRO",
@@ -1752,7 +2090,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "GVF Group",
@@ -1765,7 +2103,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Georgian Partners Growth",
@@ -1778,7 +2116,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Georgian Partners Growth",
@@ -1791,7 +2129,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Give and Go",
@@ -1804,7 +2142,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Google",
@@ -1817,7 +2155,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Google",
@@ -1830,7 +2168,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Google",
@@ -1843,7 +2181,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Government of Nova Scotia",
@@ -1856,7 +2194,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "HME",
@@ -1869,7 +2207,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "HUB",
@@ -1882,7 +2220,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Hammond Power Solutions",
@@ -1895,7 +2233,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Helcim",
@@ -1908,7 +2246,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Helcim",
@@ -1921,7 +2259,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Helm Operations",
+  "title": "Software Developer Co-op",
+  "location": "British Columbia, Canada",
+  "posting_url": "https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-01",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -1934,7 +2285,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Hitachi Energy",
@@ -1947,7 +2298,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Honeywell Aerospace",
@@ -1960,7 +2311,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Honeywell Aerospace",
@@ -1973,7 +2324,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Honeywell Aerospace",
@@ -1986,7 +2337,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Horizon Trading Solutions",
@@ -1999,7 +2350,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2012,7 +2363,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2025,7 +2376,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2038,7 +2389,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2051,7 +2402,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2064,7 +2415,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2077,7 +2428,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2090,7 +2441,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2103,7 +2454,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2116,7 +2467,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2129,7 +2480,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2142,7 +2493,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2155,7 +2506,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2168,7 +2519,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2181,7 +2532,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2194,7 +2545,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2207,7 +2558,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2220,7 +2571,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2233,7 +2584,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2246,7 +2597,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2259,7 +2610,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2272,7 +2623,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2285,7 +2636,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2298,7 +2649,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2311,7 +2662,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2324,7 +2675,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2337,7 +2688,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2350,7 +2701,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2363,7 +2714,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2376,7 +2727,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2389,7 +2740,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2402,7 +2753,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Huawei",
@@ -2415,7 +2766,150 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "AI & Automation Data Scientist Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Application Developer Intern - Contact Centre Solutions",
+  "location": "Bedford, NS, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Application Modernization Developer Intern",
+  "location": "Montreal, QC, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Applied AI Specialist Intern - Front-End Development",
+  "location": "Bedford, NS, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Customer Experience Developer Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Data Services Consultant Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Data Services Developer Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Digital Product and Delivery Consultant Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Product & Design",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Federal Software Engineer Intern - Software Engineering",
+  "location": "Ottawa, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Intern Applied AI Specialist - Cloud Full Stack Development",
+  "location": "Bedford, NS, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "IBM",
+  "title": "Microsoft Agentic AI Engineer Intern",
+  "location": "Toronto, ON, Canada",
+  "posting_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Intact Financial",
@@ -2428,7 +2922,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Intel",
@@ -2441,7 +2935,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Intel",
@@ -2493,7 +2987,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Intercept",
@@ -2506,7 +3000,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Intercept",
@@ -2519,7 +3013,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Jonas Software",
@@ -2532,7 +3026,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "KPMG",
@@ -2545,7 +3039,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "KPMG",
@@ -2558,7 +3052,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kawartha Dairy",
@@ -2571,7 +3065,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kepler Communications",
@@ -2584,7 +3078,7 @@
   "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kepler Communications",
@@ -2597,7 +3091,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kepler Communications",
@@ -2610,7 +3104,7 @@
   "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kepler Communications",
@@ -2623,7 +3117,7 @@
   "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Kepler Communications",
@@ -2636,7 +3130,7 @@
   "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it! Our mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous spa",
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Keyera",
@@ -2649,7 +3143,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Klick",
@@ -2662,7 +3156,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Klick",
@@ -2675,7 +3169,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "L3Harris Technologies",
@@ -2688,7 +3182,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "L3Harris Technologies",
@@ -2701,7 +3195,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "L3Harris Technologies",
@@ -2714,7 +3208,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Lincoln Electric",
+  "title": "Software Engineer Intern",
+  "location": "Hamilton, ON, Canada",
+  "posting_url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Lyft",
@@ -2727,7 +3234,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Lyft",
@@ -2740,7 +3247,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Lyft",
@@ -2753,7 +3260,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "MLSE",
@@ -2766,7 +3273,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "MLSE",
@@ -2779,7 +3286,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "MLSE",
@@ -2792,7 +3299,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2805,7 +3312,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2818,7 +3325,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2831,7 +3338,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2844,7 +3351,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2857,7 +3364,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2870,7 +3377,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mackenzie Investments",
@@ -2883,7 +3390,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Magna",
@@ -2896,7 +3403,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Magna International",
@@ -3026,7 +3533,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Manulife",
@@ -3039,7 +3546,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Manulife",
@@ -3052,7 +3559,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Marvell",
@@ -3078,7 +3585,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Marvell",
@@ -3104,7 +3611,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Marvell",
@@ -3130,7 +3637,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Marvell",
@@ -3143,7 +3650,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Marvell",
@@ -3208,7 +3715,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "McGill University",
@@ -3221,7 +3728,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Meta",
@@ -3234,7 +3741,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Microsoft",
@@ -3247,7 +3754,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Microsoft",
@@ -3260,7 +3767,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Microsoft",
@@ -3273,7 +3780,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Mirego",
@@ -3286,7 +3793,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Municipality of Chatham-Kent",
+  "title": "Student Geographic Information Systems Intern - GIS",
+  "location": "Chatham-Kent, ON, Canada",
+  "posting_url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-25",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3299,7 +3819,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3312,7 +3832,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3325,7 +3845,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3338,7 +3858,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3351,7 +3871,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3364,7 +3884,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3377,7 +3897,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3390,7 +3910,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3403,7 +3923,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3416,7 +3936,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3429,7 +3949,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3442,7 +3962,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3455,7 +3975,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3468,7 +3988,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3481,7 +4001,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3494,7 +4014,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3507,7 +4027,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3520,7 +4040,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3533,7 +4053,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3546,7 +4066,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3559,7 +4079,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "NVIDIA",
@@ -3572,7 +4092,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "National Bank of Canada",
@@ -3585,7 +4105,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Orennia",
@@ -3598,7 +4118,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Pason Systems",
@@ -3611,7 +4131,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Pinterest",
@@ -3624,7 +4144,98 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Precision Drilling Corporation",
+  "title": "Data Developer Intern",
+  "location": "Calgary, AB, Canada",
+  "posting_url": "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Data & AI",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Precision Drilling Corporation",
+  "title": "Drilling Engineering Intern",
+  "location": "Calgary, AB, Canada",
+  "posting_url": "https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Engineering",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Precision Drilling Corporation",
+  "title": "Energy & Emissions Intern",
+  "location": "Calgary, AB, Canada",
+  "posting_url": "https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Precision Drilling Corporation",
+  "title": "Rig Automation Software Engineer Intern",
+  "location": "Nisku, AB, Canada",
+  "posting_url": "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Price Industries",
+  "title": "Applications Assistant Intern",
+  "location": "Winnipeg, MB, Canada",
+  "posting_url": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-11-20",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Price Industries",
+  "title": "Embedded Systems Design Assistant Intern",
+  "location": "Winnipeg, MB, Canada",
+  "posting_url": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Hardware & Embedded",
+  "posted_date": "2026-11-20",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Price Industries",
+  "title": "Systems Assistant Intern",
+  "location": "Winnipeg, MB, Canada",
+  "posting_url": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": null,
+  "posted_date": "2026-11-20",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "PricewaterhouseCoopers (PwC)",
@@ -3637,7 +4248,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "ProCogia",
@@ -3650,7 +4261,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Proofpoint",
@@ -3663,7 +4274,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Proofpoint",
@@ -3676,7 +4287,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Q-Block Computing",
@@ -3689,7 +4300,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3702,7 +4313,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3715,7 +4326,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3728,7 +4339,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3741,7 +4352,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3754,7 +4365,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3767,7 +4378,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3780,7 +4391,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3793,7 +4404,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3806,7 +4417,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3819,7 +4430,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3832,7 +4443,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3845,7 +4456,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3858,7 +4469,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Qualcomm",
@@ -3871,7 +4482,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "RBC",
@@ -4755,7 +5366,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Restaurant Brands International",
@@ -4768,7 +5379,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rio Tinto",
@@ -4781,7 +5392,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4794,7 +5405,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4807,7 +5418,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4820,7 +5431,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4833,7 +5444,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4846,7 +5457,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -4859,7 +5470,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Roblox",
@@ -4872,7 +5483,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rocket Lab",
@@ -4885,7 +5496,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Rocket Lab",
@@ -4898,7 +5509,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4911,7 +5522,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4924,7 +5535,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4937,7 +5548,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4950,7 +5561,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4963,7 +5574,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4976,7 +5587,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -4989,7 +5600,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5002,7 +5613,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5015,7 +5626,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5028,7 +5639,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5041,7 +5652,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5054,7 +5665,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5067,7 +5678,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5080,7 +5691,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5093,7 +5704,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5106,7 +5717,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5119,7 +5730,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5132,7 +5743,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5145,7 +5756,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5158,7 +5769,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5171,7 +5782,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5184,7 +5795,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5197,7 +5808,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5210,7 +5821,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5223,7 +5834,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5236,7 +5847,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5249,7 +5860,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5262,7 +5873,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5275,7 +5886,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5288,7 +5899,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5301,7 +5912,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5314,7 +5925,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5327,7 +5938,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5340,7 +5951,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5353,7 +5964,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5366,7 +5977,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5379,7 +5990,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5392,7 +6003,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5405,7 +6016,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5418,7 +6029,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5431,7 +6042,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5444,7 +6055,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5457,7 +6068,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5470,7 +6081,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5483,7 +6094,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5496,7 +6107,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5509,7 +6120,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Ryan",
@@ -5522,7 +6133,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SOTI",
@@ -5535,7 +6146,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SOTI",
@@ -5548,7 +6159,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SOTI",
@@ -5561,7 +6172,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SOTI",
@@ -5574,7 +6185,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Saputo",
@@ -5587,7 +6198,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Scotiabank",
@@ -5600,7 +6211,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Scotiabank",
@@ -5613,7 +6224,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Scotiabank",
@@ -5626,7 +6237,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Scotiabank",
@@ -5639,7 +6250,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Scotiabank",
@@ -5652,7 +6263,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SiTime",
@@ -5665,7 +6276,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "SiTime",
@@ -5678,7 +6289,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Skyworks",
@@ -5691,7 +6302,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Skyworks",
@@ -5704,7 +6315,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Skyworks",
@@ -5717,7 +6328,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Spaceium",
@@ -5730,7 +6341,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Spaceium",
@@ -5743,7 +6354,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Standard Aero",
@@ -5756,7 +6367,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Steel",
@@ -5769,7 +6380,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Stripe",
@@ -5782,7 +6393,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Stripe",
@@ -5795,7 +6406,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Stripe",
@@ -5808,7 +6419,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Stripe",
@@ -5821,7 +6432,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Stripe",
@@ -5834,7 +6445,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Sun Life",
@@ -5860,7 +6471,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Superhuman",
@@ -5873,7 +6484,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "TD Bank",
@@ -5912,7 +6523,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "TechInsights",
@@ -5925,7 +6536,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "TechInsights",
@@ -5938,7 +6549,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Techo-Bloc",
@@ -5951,7 +6562,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Techo-Bloc",
@@ -5964,7 +6575,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Tenstorrent",
@@ -5977,7 +6588,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Tenstorrent",
@@ -5990,7 +6601,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Tenstorrent",
@@ -6003,7 +6614,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "The Brattle Group",
@@ -6016,7 +6627,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Thomson Reuters",
@@ -6029,7 +6640,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Tower Research Capital",
@@ -6042,7 +6653,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Tower Research Capital",
@@ -6055,7 +6666,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Township of Springwater",
@@ -6068,20 +6679,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
- },
- {
-  "company": "Type One Energy",
-  "title": "Computational Physicist Intern",
-  "location": "Vancouver, BC, Canada",
-  "posting_url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
-  "source": "Frogg Canadian internships list (community)",
-  "sector": null,
-  "posted_date": "2026-12-24",
-  "description": null,
-  "deadline": null,
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Uber",
@@ -6094,7 +6692,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Validus Risk Management",
@@ -6107,7 +6705,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Veeda AI",
@@ -6120,7 +6718,20 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Voith",
+  "title": "Software Development & Digital Transformation Intern",
+  "location": "Hawkesbury, ON, Canada",
+  "posting_url": "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
+  "source": "Frogg Canadian internships list (community)",
+  "sector": "Software & IT",
+  "posted_date": "2026-12-26",
+  "description": null,
+  "deadline": null,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  },
  {
   "company": "W.W. Grainger",
@@ -6133,7 +6744,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "W.W. Grainger",
@@ -6146,7 +6757,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "W.W. Grainger",
@@ -6159,7 +6770,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "WSP",
@@ -6172,7 +6783,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Waabi",
@@ -6185,7 +6796,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Wayve",
@@ -6198,7 +6809,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Wayve",
@@ -6211,7 +6822,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Workday",
@@ -6224,7 +6835,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "Xanadu",
@@ -6237,7 +6848,7 @@
   "description": null,
   "deadline": null,
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "company": "iA Financial Group",
